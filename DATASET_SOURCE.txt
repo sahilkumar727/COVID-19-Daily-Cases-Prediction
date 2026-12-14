@@ -1,0 +1,2 @@
+Our World in Data COVID-19 dataset: https://github.com/owid/covid-19-data
+Large CSV is intentionally not committed. Download from https://covid.ourworldindata.org/data/owid-covid-data.csv
